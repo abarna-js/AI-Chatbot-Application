@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chatbot Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>AI Chatbot</strong><small>Your helpful assistant</small></div></div>
+      <button id="newChat" class="new-chat">＋ New conversation</button>
+      <div class="sidebar-label">CHAT SETTINGS</div>
+      <label for="personality">Response style</label>
+      <select id="personality">
+        <option value="helpful">Helpful assistant</option>
+        <option value="teacher">Teacher / tutor</option>
+        <option value="friendly">Friendly and casual</option>
+        <option value="professional">Professional</option>
+      </select>
+      <div class="sidebar-note">Your recent messages are remembered during this conversation. Select New conversation to reset the context.</div>
+      <div class="sidebar-bottom">Powered by an AI language model</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="status-dot"></span><strong>AI Assistant</strong><small>Online</small></div>
+        <button id="clearChat" class="clear-btn" title="Clear conversation">Clear chat</button>
+      </header>
+
+      <section id="chatMessages" class="chat-messages" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <h1>What can I help you with?</h1>
+          <p>Ask a question, explore an idea, or get help with your studies and projects.</p>
+          <div class="suggestions">
+            <button class="suggestion">What is Artificial Intelligence?</button>
+            <button class="suggestion">Give me an example of Machine Learning.</button>
+            <button class="suggestion">How can I improve my Python skills?</button>
+            <button class="suggestion">Suggest a mini project for students.</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="composer-area">
+        <form id="chatForm" class="composer">
+          <textarea id="userInput" rows="1" maxlength="4000" placeholder="Type your message here..." aria-label="Type your message"></textarea>
+          <button id="sendButton" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <div class="composer-help">Press Enter to send · Shift + Enter for a new line</div>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
